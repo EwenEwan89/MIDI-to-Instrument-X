@@ -16,5 +16,5 @@ Since Instrument X's built-in MIDI import only reads note on/off and velocity, t
 
 
 
-1. Download `MIDI_to_Instrument_X.pyw`.
-2. Double-click the file to open the window, select your exported `.mid` file, and a ready-to-open `.ixp` project file will be created in the same folder.
+1. Download `MIDI_to_Instrument_X.pyw` to any folder
+2. Click the blue button, select your exported `.mid` file, and a ready-to-open `.ixp` project file will be created in the same folder.
