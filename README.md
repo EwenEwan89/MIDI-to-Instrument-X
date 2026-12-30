@@ -12,7 +12,8 @@ Since Instrument X's built-in MIDI import only reads note on/off and velocity, t
 * **CC3** → Roughness
 * **CC64** → Automatically connects notes held by the sustain pedal into seamless legato
 
-<img width="344" height="193" alt="image" src="https://github.com" />
+<img width="344" height="193" alt="Skjermbilde 2026-12-30 212130" src="https://github.com/user-attachments/assets/5ce3bcb4-977d-4118-8eb9-db70360b5229" />
+
 
 ## How to Use
 
