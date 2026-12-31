@@ -20,3 +20,4 @@ Since Instrument X's built-in MIDI import only reads note on/off and velocity, t
 1. Make sure **Python 3** is installed (no extra packages needed).
 2. Download `MIDI_to_Instrument_X.pyw` to any folder and double-click it to open.
 3. Click the blue button, select your exported `.mid` file, and a ready-to-open `.ixp` project file will be created in the same folder.
+4. Or download the exe file if you don't want to install Python.
